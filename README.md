@@ -31,7 +31,7 @@ Scripts em Python para automação de tarefas e integração com APIs.
 
 ## 📫 Contato
 
-- [LinkedIn](https://www.linkedin.com/in/fflucasff)  
+- [LinkedIn](https://www.linkedin.com/in/lucasff-dev)  
 - Email: lucasfernandes@gec.inatel.br  
 
 ---
